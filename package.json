@@ -10,7 +10,7 @@
   "dependencies": {
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "volgistics-api-client": "^1.0.4",
+    "volgistics-api-client": "^1.1.0",
     "@types/express": "^5.0.0",
     "@types/node": "^22.13.1",
     "@types/cors": "^2.8.17",
