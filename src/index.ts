@@ -14,7 +14,8 @@ app.use('/schedule', scheduleRouter);
 app.get('/', (_, res) => {
   res.send({
     up: true,
-    orgId: process.env.ORG_ID
+    orgId: process.env.ORG_ID,
+    hasApiKey: !!process.env.API_KEY,
   });
 });
 
